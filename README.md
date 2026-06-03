@@ -4,6 +4,7 @@ A simple food ordering application built with **HTML, CSS, and JavaScript** to p
 
 ## 📸 Preview
 
+
 Users can:
 
 - Browse menu items
@@ -13,34 +14,6 @@ Users can:
 - Complete an order
 - Enter payment details
 - Receive an order confirmation message
-
----
-
-## 🚀 Features
-
-### Menu Rendering
-- Menu items are dynamically generated from JavaScript data.
-- Each item displays:
-  - Image
-  - Name
-  - Ingredients
-  - Price
-
-### Order Management
-- Add items to the cart using the **"+"** button.
-- Remove individual items from the order.
-- Automatically updates:
-  - Order list
-  - Total price
-
-### Checkout Flow
-- "Complete Order" button opens a payment modal.
-- Form validation using HTML input attributes.
-- Displays an order confirmation message after payment submission.
-
-### Responsive Layout
-- Clean and centered design.
-- Uses Flexbox for layout management.
 
 ---
 
