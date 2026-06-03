@@ -4,10 +4,10 @@ A simple food ordering application built with **HTML, CSS, and JavaScript** to p
 
 ## 📸 Preview
 <p align="center">
-  <img src="images/menu.png" width="25%">
-  <img src="images/order.png" width="25%">
-  <img src="images/pay.png" width="25%">
-  <img src="images/status.png" width="25%">
+  <img src="images/menu.png" width="24%">
+  <img src="images/order.png" width="24%">
+  <img src="images/pay.png" width="24%">
+  <img src="images/status.png" width="24%">
 </p>
 
 
