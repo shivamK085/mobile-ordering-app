@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Smythe", sans-serif;
+}
+
+.container {
+    width: 600px;
+    margin: 0 auto;
+}
+
+
+main {
+    width: 510px;
+    margin: 0 auto;
+}
+
+header img {
+    width: 100%;
+}
+
+.item {
+    border-bottom: 1px solid lightgray;
+    padding: 45px 0;
+}
+
+.item-inner {
+    display: flex;
+    justify-content: space-between;
+}
+
+.item-details {
+    display: flex;
+    gap: 30px;
+}
+
+.item-img {
+    background-size: cover;
+    width: 74px;
+    object-fit: contain;
+}
+
+.item-add {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 200;
+    padding: 10px;
+    width: 30px;
+    height: 30px;
+    font-size: 32px;
+    border: 1px solid #d2d2d2;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+p {
+    margin: 0 0 8px;
+}
+
+.item-name {
+    font-size: 28px;
+}
+
+.item-ingredients {
+    color: #8b8b8b;
+    font-size: 16px;
+}
+
+.notHidden {
+    display: inline;
+}
+
+.order {
+    display: none;
+    text-align: center;
+    font-size: 28px;
+    font-weight: lighter;
+}
+
+.order-inner{
+    margin-bottom: 40px;
+}
+
+.item-name {
+    margin-right: 13px;
+}
+
+.item-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.order-details {
+    border-bottom: 2px solid black;
+    padding-bottom: 20px;
+}
+
+.price-div {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+
+.price {
+    font-size: 20px;
+}
+
+.remove-btn {
+    border: none;
+    background-color: white;
+    color: BBBBBB;
+}
+
+.order-btn {
+    width: 100%;
+    background-color: 16DB99;
+    border: none;
+    color: white;
+    padding: 18px 0;
+    font-size: 16px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 40px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.payment-modal{
+    display: none; /* flex when displayed */
+    margin: auto;
+    position: fixed;
+    top: 300px;
+    left: 0;
+    right: 0;
+    padding: 40px 10px 20px 10px;
+    background-color: white;
+    width: 520px;
+    box-shadow: 5px 5px 255px;
+    flex-direction: column;
+    align-items: center;
+    font-family: "verdana";
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.payment-modal-inner{
+    text-align: center;
+}
+
+input {
+    display: block;
+    width: 475px;
+    padding: 16px 26px;
+    border: 1px solid #757575;
+    border-radius: 4px;
+    margin-top: 23px;
+    font-size: 15px;
+}
+
+.order-status{
+    display: none;
+    text-align: center;
+    font-size: 32px;
+    font-weight: lighter;
+    background-color: #ECFDF5;
+    padding: 50px;
+    margin: 45px auto;
+}
