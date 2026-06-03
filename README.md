@@ -3,6 +3,12 @@
 A simple food ordering application built with **HTML, CSS, and JavaScript** to practice fundamental JavaScript concepts such as DOM manipulation, event handling, dynamic rendering, and state management.
 
 ## 📸 Preview
+<p align="center">
+  <img src="images/menu.png" width="25%">
+  <img src="images/order.png" width="25%">
+  <img src="images/pay.png" width="25%">
+  <img src="images/status.png" width="25%">
+</p>
 
 
 Users can:
